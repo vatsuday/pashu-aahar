@@ -1,0 +1,189 @@
+{
+  "meta": {
+    "siteTitle": "Dhruv Pashu Aahar | Cattle Feed & Animal Nutrition",
+    "siteDescription": "Dhruv Pashu Aahar — cattle feed and animal nutrition for Indian farmers, dairy owners and trade partners."
+  },
+  "common": {
+    "skipToContent": "Skip to main content",
+    "language": "Language",
+    "switchToHindi": "हिन्दी",
+    "switchToEnglish": "English",
+    "placeholder": "Placeholder",
+    "provisional": "Provisional",
+    "toBeConfirmed": "To be confirmed by client",
+    "illustrative": "Illustrative",
+    "demoNotice": "Demo website for client review. Some content is provisional.",
+    "underConstruction": "This page is being designed and will be ready in the next milestone."
+  },
+  "nav": {
+    "home": "Home",
+    "about": "About Us",
+    "products": "Our Products",
+    "allProducts": "All Products",
+    "manufacturing": "Quality & Manufacturing",
+    "network": "Our Network",
+    "farmerCorner": "Farmer Corner",
+    "gallery": "Media & Gallery",
+    "distributor": "Become a Distributor",
+    "contact": "Contact Us",
+    "openMenu": "Open menu",
+    "closeMenu": "Close menu",
+    "short": {
+      "manufacturing": "Quality",
+      "network": "Network",
+      "farmerCorner": "Farmer Corner",
+      "gallery": "Gallery",
+      "distributor": "Distributors"
+    },
+    "mainMenu": "Main navigation",
+    "productsMenu": "Products menu"
+  },
+  "topbar": {
+    "support": "Customer Support",
+    "email": "Email",
+    "comingSoon": "Details coming soon",
+    "social": "Social media links (coming soon)",
+    "socialComingSoon": "link coming soon"
+  },
+  "buttons": {
+    "exploreProducts": "Explore Products",
+    "becomeDistributor": "Become a Distributor",
+    "readMore": "Read More",
+    "viewDetails": "View Details",
+    "enquireNow": "Enquire Now",
+    "viewAllProducts": "View All Products",
+    "contactUs": "Contact Us",
+    "submit": "Submit",
+    "submitting": "Validating…",
+    "backToTop": "Back to top"
+  },
+  "network": {
+    "eyebrow": "Our Network",
+    "heading": "A trusted network across the region",
+    "districts": "Total Districts",
+    "villages": "Total Villages",
+    "distributors": "Total Distributors",
+    "retailers": "Total Retailers"
+  },
+  "forms": {
+    "fullName": "Full Name",
+    "mobile": "Mobile Number",
+    "email": "Email Address",
+    "state": "State",
+    "district": "District",
+    "pinCode": "PIN Code",
+    "businessType": "Business Type",
+    "experience": "Existing Business Experience",
+    "additionalInfo": "Additional Information",
+    "subject": "Subject",
+    "message": "Message",
+    "consent": "I agree to be contacted regarding this enquiry.",
+    "demoSuccess": "Demo completed successfully. No information has been submitted.",
+    "demoDisclaimer": "This is a demonstration form. Nothing you enter is sent, stored or logged.",
+    "errors": {
+      "required": "This field is required.",
+      "mobile": "Enter a valid 10-digit Indian mobile number.",
+      "email": "Enter a valid email address.",
+      "pinCode": "Enter a valid 6-digit PIN code.",
+      "consent": "Please accept to continue.",
+      "tooShort": "This entry is too short.",
+      "tooLong": "This entry is too long."
+    },
+    "selectPlaceholder": "Select",
+    "successTitle": "Thank you",
+    "simulatedNotice": "Demo only: submissions are simulated. Nothing is sent or stored.",
+    "resetForm": "Fill the form again"
+  },
+  "footer": {
+    "quickLinks": "Quick Links",
+    "productCategories": "Product Categories",
+    "business": "Business Enquiries",
+    "contact": "Contact",
+    "followUs": "Follow Us",
+    "rights": "All rights reserved.",
+    "intro": "Cattle feed and animal nutrition for farmers, dairy owners and trade partners.",
+    "dealerEnquiry": "Dealer Enquiry",
+    "photoNote": "Photographs are illustrative stock images (Unsplash).",
+    "demoNote": "Demo website for client review — not for public use."
+  },
+  "hero": {
+    "label": "Featured highlights",
+    "previous": "Previous slide",
+    "next": "Next slide",
+    "pause": "Pause slideshow",
+    "play": "Play slideshow",
+    "goTo": "Go to slide",
+    "slide": "Slide",
+    "of": "of"
+  },
+  "home": {
+    "about": {
+      "eyebrow": "About Dhruv Pashu Aahar",
+      "heading": "Rooted in the needs of India's cattle farmers",
+      "body1": "Dhruv Pashu Aahar is a cattle feed and animal nutrition brand built around a simple idea: when cattle are well fed, farming families do better.",
+      "body2": "Through a network of distributors and village retailers, we work to make dependable cattle feed easy to find for farmers, dairy owners and trade partners.",
+      "point1": "Cattle feed and animal nutrition",
+      "point2": "Serving farmers, dairies and trade partners",
+      "point3": "Wide village-level reach"
+    },
+    "products": {
+      "eyebrow": "Our Products",
+      "heading": "Feed for every stage of your herd",
+      "intro": "Explore the Dhruv Pashu Aahar range. The categories shown are illustrative and will be updated with the confirmed product line.",
+      "illustrativeNote": "Illustrative product range — details to be confirmed."
+    },
+    "network": {
+      "intro": "Our reach across the region, as shared by Dhruv Pashu Aahar."
+    },
+    "why": {
+      "eyebrow": "Why Choose Us",
+      "heading": "What we stand for",
+      "intro": "The principles that guide how we work with farmers and partners."
+    },
+    "manufacturing": {
+      "eyebrow": "Quality & Manufacturing",
+      "heading": "From raw material to your village",
+      "intro": "A look at how cattle feed typically moves from selected ingredients to your nearest retailer.",
+      "note": "Illustrative process and images — to be verified by Dhruv Pashu Aahar.",
+      "step": "Step",
+      "learnMore": "Learn about our quality"
+    },
+    "farmer": {
+      "eyebrow": "Farmer Corner",
+      "heading": "Knowledge for better cattle care",
+      "intro": "Simple, practical reading for farmers and dairy owners.",
+      "minRead": "min read",
+      "sample": "Sample article",
+      "viewAll": "Visit Farmer Corner"
+    },
+    "gallery": {
+      "eyebrow": "Media & Gallery",
+      "heading": "Moments from the field",
+      "intro": "Illustrative photographs. Company photographs will replace these after approval.",
+      "all": "All",
+      "filterLabel": "Filter gallery",
+      "viewAll": "View full gallery",
+      "open": "Open image",
+      "close": "Close",
+      "previous": "Previous image",
+      "next": "Next image",
+      "dialogLabel": "Image viewer"
+    },
+    "distributor": {
+      "eyebrow": "Business Partnership",
+      "heading": "Grow Your Business With Dhruv Pashu Aahar",
+      "body": "Join a network of 190 distributors and 18,000 retailers. Tell us about your business and our team will get in touch.",
+      "secondary": "Talk to our team"
+    },
+    "contact": {
+      "eyebrow": "Contact Us",
+      "heading": "We'd like to hear from you",
+      "intro": "Have a question about our products or partnership? Send us a message.",
+      "address": "Office Address",
+      "support": "Customer Support",
+      "email": "Email",
+      "mapPlaceholder": "Map will be added once the office location is confirmed.",
+      "formHeading": "Send an enquiry"
+    }
+  }
+}

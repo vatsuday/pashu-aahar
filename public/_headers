@@ -1,0 +1,7 @@
+# Cloudflare Pages headers. Demo site: keep out of search engines until client approval.
+# (robots.txt is intentionally NOT used to block crawling — crawlers must be able
+#  to read the noindex signal for it to take effect.)
+/*
+  X-Robots-Tag: noindex, nofollow
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin
