@@ -1,0 +1,14 @@
+// Cloudflare config: this site is a static export (next.config.ts → output: "export"),
+// so Cloudflare serves the files in ./out directly. No server code, no Worker script.
+{
+  "$schema": "./node_modules/wrangler/config-schema.json",
+  "name": "pashu-aahar",
+  "compatibility_date": "2026-11-29",
+  "assets": {
+    "directory": "./out",
+    // /about/ → out/about/index.html (matches trailingSlash: true)
+    "html_handling": "auto-trailing-slash",
+    // Unknown URLs show the site's own 404 page
+    "not_found_handling": "404-page"
+  }
+}

@@ -82,5 +82,8 @@ The demo is **noindex**. It uses `robots` metadata in the root layout plus an `X
 
 ## Deployment
 
-The full Cloudflare Pages steps are added in Milestone 6. In short: build command `npm run build`, output directory `out`.
+`wrangler.jsonc` tells Cloudflare to serve the static `out/` folder (no server code).
+In Cloudflare (Workers & Pages → connect the Git repository) use build command `npm run build` and deploy command `npx wrangler deploy`.
+Without `wrangler.jsonc`, `wrangler deploy` tries to set the project up as a Next.js server (OpenNext), which fails for this static export.
+Full deployment notes follow in Milestone 6.
 Nothing is deployed to an external account without the owner's permission.
